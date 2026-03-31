@@ -1,0 +1,10 @@
+__pycache__/ 
+*.pyc
+.venv/
+.x11_project
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+data/*
+!data/Electric_Production.csv
